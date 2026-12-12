@@ -1,7 +1,7 @@
 import React from 'react';
 
-const FULL_LOGO_URL = '/src/assets/images/breeze_daniele_logo_1791322631894.jpg';
-const EMBLEM_ICON_URL = '/src/assets/images/breeze_daniele_emblem_1791322645456.jpg';
+const FULL_LOGO_URL = '/breeze_daniele_logo_1791322631894.jpg';
+const EMBLEM_ICON_URL = '/breeze_daniele_emblem_1791322645456.jpg';
 
 interface LogoProps {
   className?: string;
@@ -33,3 +33,4 @@ export default function Logo({
     </div>
   );
 }
+
